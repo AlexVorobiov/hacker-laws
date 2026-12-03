@@ -935,3 +935,527 @@ https://www.amazon.sg/Clean-Code-Handbook-Software-Craftsmanship/dp/0132350882
 Історія криптографії показала, що відкрите обговорення й аналіз криптографічних систем сприяють створенню кращих і захищеніших систем, оскільки дослідники можуть перевіряти їх і виявляти потенційні вразливості.
 
 - [Максима Шеннона](#todo)
+
+<a id="the-dead-sea-effect"></a>
+
+### Ефект Мертвого моря (Dead Sea Effect)
+
+[Ефект Мертвого моря — Брюс Ф. Вебстер](http://brucefwebster.com/2008/04/11/the-wetware-crisis-the-dead-sea-effect/)
+
+> ...Найталановитіші й найефективніші ІТ-інженери найімовірніше йдуть — «випаровуються»... Ті, хто схильний залишатися, утворюють «осад» — найменш талановиті й найменш ефективні ІТ-інженери.
+>
+> _Брюс Ф. Вебстер_
+
+Ефект Мертвого моря припускає, що в будь-якій організації рівень навичок, таланту та ефективності інженерів часто обернено пропорційний тривалості їхньої роботи в компанії.
+
+Зазвичай висококваліфікованим інженерам легко знайти роботу в іншому місці, і вони першими це роблять. Інженери із застарілими або недостатньо розвиненими навичками схильні залишатися в компанії, оскільки знайти іншу роботу їм складно. Це особливо помітно, якщо за час роботи в компанії вони отримували поступові підвищення зарплати: знайти рівноцінну оплату в іншому місці може бути непросто.
+
+<a id="the-dilbert-principle"></a>
+
+### Принцип Ділберта (Dilbert Principle)
+
+[Принцип Ділберта у Вікіпедії](https://en.wikipedia.org/wiki/Dilbert_principle)
+
+> Компанії схильні систематично підвищувати некомпетентних працівників до керівних посад, щоб усунути їх із робочого процесу.
+>
+> _Скотт Адамс_
+
+Принцип Ділберта — управлінська концепція, розроблена Скоттом Адамсом, автором коміксу Dilbert, під впливом [принципу Пітера](#the-peter-principle). Згідно з принципом Ділберта, працівників, які ніколи не були компетентними, підвищують до керівних посад, щоб обмежити шкоду, якої вони можуть завдати. Адамс уперше пояснив принцип у статті Wall Street Journal 1995 року, а потім розвинув його в книжці про бізнес [The Dilbert Principle](#reading-list) 1996 року.
+
+Див. також:
+
+- [Принцип Пітера](#the-peter-principle)
+- [Закон Патта](#putts-law)
+
+<a id="the-pareto-principle-the-8020-rule"></a>
+
+### Принцип Парето (правило 80/20, Pareto Principle)
+
+[Принцип Парето у Вікіпедії](https://en.wikipedia.org/wiki/Pareto_principle)
+
+> Більшість речей у житті розподілені нерівномірно.
+
+Принцип Парето припускає, що в деяких випадках більшість результатів забезпечує менша частина вхідних чинників:
+
+- 80% певного програмного продукту можна написати за 20% загального відведеного часу (і навпаки, найскладніші 20% коду потребують 80% часу).
+- 20% зусиль забезпечують 80% результату.
+- 20% роботи забезпечують 80% доходу.
+- 20% помилок спричиняють 80% аварійних завершень роботи.
+- На 20% функціональності припадає 80% використання.
+
+У 1940-х роках американський інженер румунського походження доктор Джозеф Джуран, якого широко визнають одним із засновників управління якістю, [почав застосовувати принцип Парето до проблем якості](https://en.wikipedia.org/wiki/Joseph_M._Juran).
+
+Цей принцип також відомий як правило 80/20, закон життєво важливої меншості та принцип розрідженості чинників.
+
+Приклади з реального світу:
+
+- У 2002 році Microsoft повідомила, що виправлення 20% помилок, про які найчастіше повідомляли користувачі, усуне 80% пов'язаних із ними помилок та аварійних завершень роботи Windows і Office ([джерело](https://www.crn.com/news/security/18821726/microsofts-ceo-80-20-rule-applies-to-bugs-not-just-features.htm)).
+
+<a id="the-shirky-principle"></a>
+
+### Принцип Ширкі (Shirky Principle)
+
+[Пояснення принципу Ширкі](https://kk.org/thetechnium/the-shirky-prin/)
+
+> Інституції намагатимуться зберігати проблему, розв'язанням якої вони є.
+>
+> _Клей Ширкі_
+
+Принцип Ширкі припускає, що складні рішення — компанія, галузь або технологія — можуть настільки зосередитися на проблемі, яку розв'язують, що мимоволі сприятимуть її збереженню. Це може бути свідомим (компанія намагається знайти нові аспекти проблеми, що виправдовують подальшу розробку рішення) або ненавмисним (нездатність чи небажання прийняти або створити рішення, яке повністю розв'язує проблему чи усуває потребу в її розв'язанні).
+
+Споріднені ідеї:
+
+- Відомий вислів Ептона Сінклера: «Важко змусити людину зрозуміти щось, якщо її зарплата залежить від того, що вона цього не розуміє!»
+- Книжка Клейтона Крістенсена *The Innovator's Dilemma*.
+
+Див. також:
+
+- [Принцип Парето](#the-pareto-principle-the-8020-rule)
+
+<a id="the-stochastic-parrot"></a>
+
+### Стохастичний папуга (Stochastic Parrot)
+
+[On the Dangers of Stochastic Parrots — Бендер, Ґебру та ін. (2021)](https://dl.acm.org/doi/10.1145/3442188.3445922)
+
+> Усупереч враженню, яке може виникнути, коли ми спостерігаємо результати її роботи, мовна модель — це система, що довільно поєднує послідовності мовних форм, які зустрічала у своїх величезних навчальних даних, на основі ймовірнісної інформації про їхні поєднання, але без урахування значення: стохастичний папуга.
+>
+> _Емілі М. Бендер, Тімніт Ґебру та ін. (2021)_
+
+Цей термін виражає тезу, що великі мовні моделі (LLM) генерують статистично ймовірні послідовності тексту на основі навчальних даних без справжнього розуміння. Суть у тому, що впевнений тон відповіді не є доказом її правильності чи розуміння.
+
+Моделі можуть «галюцинувати» й справді це роблять: генерують правдоподібний текст або впевнено висловлюють твердження, хибність яких можна довести. Це не знецінює моделі, але підкреслює важливі характеристики, які необхідно враховувати під час їх використання.
+
+Див. також:
+
+- [Гіркий урок](#the-bitter-lesson)
+- [Усі моделі хибні (закон Джорджа Бокса)](#all-models-are-wrong-george-boxs-law)
+
+<a id="the-peter-principle"></a>
+
+### Принцип Пітера (Peter Principle)
+
+[Принцип Пітера у Вікіпедії](https://en.wikipedia.org/wiki/Peter_principle)
+
+> Люди в ієрархії схильні підніматися до свого «рівня некомпетентності».
+>
+> _Лоуренс Дж. Пітер_
+
+Принцип Пітера — управлінська концепція, розроблена Лоуренсом Дж. Пітером. Він зауважив, що людей, які добре виконують свою роботу, підвищують доти, доки вони не досягнуть рівня, на якому більше не є успішними (свого «рівня некомпетентності»). На цьому етапі через вищу посаду їх менш імовірно звільнять з організації (якщо лише вони не працюватимуть разюче погано). Тож вони залишатимуться на посаді, для якої мають мало необхідних навичок: навички, що зробили їх успішними раніше, не обов'язково є навичками, потрібними на новій роботі.
+
+Це особливо цікаво для інженерів, які починають кар'єру на суто технічних посадах, але часто з часом переходять до *управління* іншими інженерами, що вимагає принципово іншого набору навичок.
+
+Див. також:
+
+- [Принцип Ділберта](#the-dilbert-principle)
+- [Закон Патта](#putts-law)
+
+<a id="the-robustness-principle-postels-law"></a>
+
+### Принцип робастності (закон Постела, Robustness Principle)
+
+[Принцип робастності у Вікіпедії](https://en.wikipedia.org/wiki/Robustness_principle)
+
+> Будьте консервативними в тому, що робите, і ліберальними в тому, що приймаєте від інших.
+
+Цей принцип часто застосовують у розробці серверних застосунків. Він стверджує, що дані, які ви надсилаєте іншим, мають бути якомога мінімальнішими та відповідати специфікації, але слід намагатися приймати вхідні дані, що не відповідають специфікації, якщо їх можна обробити.
+
+Мета принципу — побудова робастних систем, здатних обробляти некоректно сформовані вхідні дані, якщо їхній намір усе ще можна зрозуміти. Однак приймання таких даних потенційно має наслідки для безпеки, особливо якщо їхню обробку недостатньо протестовано. Ці наслідки та інші проблеми описав Ерік Оллман у статті [The Robustness Principle Reconsidered](https://queue.acm.org/detail.cfm?id=1999945).
+
+З часом приймання даних, що не відповідають специфікації, може підірвати здатність протоколів розвиватися, оскільки розробники реалізацій зрештою почнуть покладатися на цю поблажливість під час створення своєї функціональності.
+
+Див. також:
+
+- [Закон Гайрума](#hyrums-law-the-law-of-implicit-interfaces)
+
+<a id="solid"></a>
+
+### SOLID
+
+Це акронім, який позначає:
+
+- [S — принцип єдиної відповідальності](#the-single-responsibility-principle) (Single Responsibility Principle).
+- [O — принцип відкритості/закритості](#the-openclosed-principle) (Open/Closed Principle).
+- [L — принцип підстановки Лісков](#the-liskov-substitution-principle) (Liskov Substitution Principle).
+- [I — принцип розділення інтерфейсів](#the-interface-segregation-principle) (Interface Segregation Principle).
+- [D — принцип інверсії залежностей](#the-dependency-inversion-principle) (Dependency Inversion Principle).
+
+Це ключові принципи об'єктно-орієнтованого програмування (ООП). Такі принципи проєктування мають допомагати розробникам створювати системи, які легше підтримувати.
+
+<a id="the-single-responsibility-principle"></a>
+
+### Принцип єдиної відповідальності (Single Responsibility Principle, SRP)
+
+[Принцип єдиної відповідальності у Вікіпедії](https://en.wikipedia.org/wiki/Single_responsibility_principle)
+
+> Кожен модуль або клас повинен мати лише одну відповідальність.
+
+Перший із принципів [SOLID](#solid). Він припускає, що модулі або класи мають виконувати одну й лише одну справу. На практиці це означає, що одна невелика зміна функціональності програми має вимагати змін лише в одному компоненті. Наприклад, зміна способу перевірки складності пароля має потребувати змін лише в одній частині програми.
+
+Теоретично це має робити код надійнішим і простішим для змін. Якщо відомо, що компонент має лише одну відповідальність, *тестувати* зміну в ньому має бути простіше. У попередньому прикладі зміна компонента перевірки складності пароля має впливати лише на функціональність, пов'язану зі складністю пароля. Оцінювати вплив зміни компонента, що має багато відповідальностей, може бути значно складніше.
+
+Див. також:
+
+- Об'єктно-орієнтоване програмування.
+- [SOLID](#solid)
+
+<a id="the-openclosed-principle"></a>
+
+### Принцип відкритості/закритості (Open/Closed Principle, OCP)
+
+[Принцип відкритості/закритості у Вікіпедії](https://en.wikipedia.org/wiki/Open%E2%80%93closed_principle)
+
+> Сутності мають бути відкритими для розширення та закритими для модифікації.
+
+Другий із принципів [SOLID](#solid). Він стверджує, що поведінку сутностей (класів, модулів, функцій тощо) має бути можливо *розширювати*, але їхня *наявна* поведінка не повинна піддаватися модифікації.
+
+Уявімо модуль, який перетворює документ Markdown на HTML. Припустімо, до специфікації Markdown додано новий синтаксис для підтримки математичних рівнянь. Модуль має бути *відкритим для розширення*, щоб реалізувати новий математичний синтаксис. Однак реалізації наявного синтаксису (абзаців, маркованих списків тощо) мають бути *закритими для модифікації*. Вони вже працюють, і ми не хочемо, щоб їх змінювали.
+
+Цей принцип особливо актуальний для об'єктно-орієнтованого програмування, де можна проєктувати об'єкти так, щоб їх було легко розширювати, але уникати проєктування об'єктів, наявна поведінка яких може змінюватися непередбачувано.
+
+Див. також:
+
+- Об'єктно-орієнтоване програмування.
+- [SOLID](#solid)
+
+<a id="the-liskov-substitution-principle"></a>
+
+### Принцип підстановки Лісков (Liskov Substitution Principle, LSP)
+
+[Принцип підстановки Лісков у Вікіпедії](https://en.wikipedia.org/wiki/Liskov_substitution_principle)
+
+> Має бути можливо замінити тип його підтипом, не порушуючи роботи системи.
+
+Третій із принципів [SOLID](#solid). Він стверджує, що якщо компонент залежить від певного типу, то має бути здатним використовувати підтипи цього типу без збоїв системи та без необхідності знати подробиці конкретного підтипу.
+
+Наприклад, уявімо метод, який читає XML-документ зі структури, що представляє файл. Якщо метод використовує базовий тип «файл», то будь-який тип, похідний від «файлу», має бути придатним для використання в цій функції. Якщо тип «файл» підтримує переміщення назад, і XML-парсер використовує цю можливість, але похідний тип «мережевий файл» зазнає збою під час спроби переміщення назад, то «мережевий файл» порушує цей принцип.
+
+Цей принцип особливо актуальний для об'єктно-орієнтованого програмування, де ієрархії типів потрібно ретельно моделювати, щоб не вводити в оману користувачів системи.
+
+Див. також:
+
+- Об'єктно-орієнтоване програмування.
+- [SOLID](#solid)
+
+<a id="the-interface-segregation-principle"></a>
+
+### Принцип розділення інтерфейсів (Interface Segregation Principle, ISP)
+
+[Принцип розділення інтерфейсів у Вікіпедії](https://en.wikipedia.org/wiki/Interface_segregation_principle)
+
+> Жоден клієнт не повинен бути змушений залежати від методів, яких він не використовує.
+
+Четвертий із принципів [SOLID](#solid). Він стверджує, що споживачі компонента не мають залежати від функцій цього компонента, яких вони насправді не використовують.
+
+Наприклад, уявімо метод, який читає XML-документ зі структури, що представляє файл. Йому потрібно лише читати байти й переміщуватися вперед або назад у файлі. Якщо цей метод потрібно оновити через зміну непов'язаної функціональності файлової структури (наприклад, оновлення моделі дозволів, що представляє безпеку файлу), принцип порушено. Краще, щоб файл реалізовував інтерфейс потоку з можливістю позиціювання (seekable stream), а XML-зчитувач використовував саме його.
+
+Цей принцип особливо актуальний для об'єктно-орієнтованого програмування, де інтерфейси, ієрархії та абстрактні типи використовують, щоб мінімізувати зв'язність (coupling) між різними компонентами. Качина типізація (duck typing) — підхід, який забезпечує дотримання цього принципу, усуваючи явні інтерфейси.
+
+Див. також:
+
+- Об'єктно-орієнтоване програмування.
+- [SOLID](#solid)
+- Качина типізація (Duck Typing).
+- Послаблення зв'язності (Decoupling).
+
+<a id="the-dependency-inversion-principle"></a>
+
+### Принцип інверсії залежностей (Dependency Inversion Principle, DIP)
+
+[Принцип інверсії залежностей у Вікіпедії](https://en.wikipedia.org/wiki/Dependency_inversion_principle)
+
+> Високорівневі модулі не повинні залежати від низькорівневих реалізацій.
+
+П'ятий із принципів [SOLID](#solid). Він стверджує, що високорівневим компонентам, які координують роботу інших компонентів, не потрібно знати подробиць своїх залежностей.
+
+Наприклад, уявімо програму, яка зчитує метадані з вебсайту. Можна було б припустити, що головний компонент має знати про компонент завантаження вмісту вебсторінки, а потім про компонент зчитування метаданих. Якщо врахувати інверсію залежностей, головний компонент залежатиме лише від абстрактного компонента, здатного отримувати байтові дані, та абстрактного компонента, здатного зчитувати метадані з потоку байтів. Головний компонент не знатиме про TCP/IP, HTTP, HTML тощо.
+
+Цей принцип складний, оскільки може здаватися, що він «інвертує» очікувані залежності в системі (звідси назва). На практиці це також означає, що окремий компонент-координатор має забезпечити використання правильних реалізацій абстрактних типів. Наприклад, у попередньому прикладі *щось* усе одно має надати компоненту зчитування метаданих завантажувач файлів через HTTP і зчитувач HTML-метатегів. Це вже стосується таких патернів, як інверсія керування (Inversion of Control) і впровадження залежностей (Dependency Injection).
+
+Див. також:
+
+- Об'єктно-орієнтоване програмування.
+- [SOLID](#solid)
+- Інверсія керування (Inversion of Control).
+- Впровадження залежностей (Dependency Injection).
+
+<a id="the-dry-principle"></a>
+
+### Принцип DRY (Don't Repeat Yourself)
+
+[Принцип DRY у Вікіпедії](https://en.wikipedia.org/wiki/Don%27t_repeat_yourself)
+
+> Кожна одиниця знання повинна мати єдине, однозначне й авторитетне представлення в межах системи.
+
+DRY — акронім від *Don't Repeat Yourself* («Не повторюйся»). Цей принцип покликаний допомагати розробникам зменшувати повторення коду й зберігати інформацію в одному місці. Його навели 1999 року Ендрю Гант і Дейв Томас у книжці [The Pragmatic Programmer](https://en.wikipedia.org/wiki/The_Pragmatic_Programmer).
+
+> Протилежністю DRY було б WET (Write Everything Twice — «Пиши все двічі» або We Enjoy Typing — «Нам подобається друкувати»).
+
+На практиці, якщо однакова інформація міститься у двох або більше місцях, можна застосувати DRY, об'єднати її в одному місці й повторно використовувати всюди, де це потрібно.
+
+Див. також:
+
+- [The Pragmatic Programmer](https://en.wikipedia.org/wiki/The_Pragmatic_Programmer)
+
+<a id="the-kiss-principle"></a>
+
+### Принцип KISS (Keep It Simple, Stupid)
+
+[KISS у Вікіпедії](https://en.wikipedia.org/wiki/KISS_principle)
+
+> Роби просто, дурню.
+
+Принцип KISS стверджує, що більшість систем працюють найкраще, коли їх залишають простими, а не ускладнюють. Отже, простота має бути однією з головних цілей проєктування, а зайвої складності слід уникати. Вислів виник у ВМС США 1960 року й асоціюється з авіаційним інженером Келлі Джонсоном.
+
+Найкраще принцип ілюструє історія про те, як Джонсон дав команді інженерів-проєктувальників жменю інструментів і поставив завдання: реактивний літак, який вони проєктують, має бути придатним для ремонту звичайним механіком у польових бойових умовах лише за допомогою цих інструментів. Тож слово «дурню» тут стосується співвідношення між характером поломок і складністю наявних інструментів для їх усунення, а не здібностей самих інженерів.
+
+Див. також:
+
+- [Закон Галла](#galls-law)
+
+<a id="yagni"></a>
+
+### YAGNI (You Aren't Gonna Need It)
+
+[YAGNI у Вікіпедії](https://en.wikipedia.org/wiki/You_ain%27t_gonna_need_it)
+
+> Завжди реалізовуйте щось тоді, коли воно справді потрібне, а не тоді, коли лише передбачаєте, що воно знадобиться.
+>
+> ([Рон Джеффріс](https://twitter.com/RonJeffries)) — співзасновник XP та автор книжки Extreme Programming Installed.
+
+Цей принцип екстремального програмування (Extreme Programming, XP) пропонує розробникам реалізовувати лише функціональність, необхідну для поточних вимог, і не намагатися передбачати майбутнє, реалізовуючи функціональність, яка може знадобитися згодом.
+
+Дотримання принципу має зменшувати кількість невикористаного коду в кодовій базі й запобігати марнуванню часу та зусиль на функціональність, яка не приносить цінності.
+
+Див. також:
+
+- [Список літератури: Extreme Programming Installed](#reading-list)
+
+<a id="the-fallacies-of-distributed-computing"></a>
+
+### Хибні припущення розподілених обчислень (Fallacies of Distributed Computing)
+
+[Хибні припущення розподілених обчислень у Вікіпедії](https://en.wikipedia.org/wiki/Fallacies_of_distributed_computing)
+
+Також відомі як *Fallacies of Networked Computing*. Це список припущень (або переконань) щодо розподілених обчислень, які можуть призвести до невдач у розробці програмного забезпечення:
+
+- Мережа надійна.
+- Затримка дорівнює нулю.
+- Пропускна здатність нескінченна.
+- Мережа захищена.
+- Топологія не змінюється.
+- Адміністратор лише один.
+- Вартість передавання даних дорівнює нулю.
+- Мережа однорідна.
+
+Перші чотири пункти сформулювали [Білл Джой](https://en.wikipedia.org/wiki/Bill_Joy) і [Том Лайон](https://twitter.com/aka_pugs) приблизно 1991 року. [Джеймс Гослінг](https://en.wikipedia.org/wiki/James_Gosling) уперше класифікував їх як Fallacies of Networked Computing. [Л. Пітер Дойч](https://en.wikipedia.org/wiki/L._Peter_Deutsch) додав п'яте, шосте й сьоме припущення. Наприкінці 1990-х Гослінг додав восьме.
+
+Група надихалася тим, що на той час відбувалося в [Sun Microsystems](https://en.wikipedia.org/wiki/Sun_Microsystems).
+
+Ці хибні припущення слід ретельно враховувати під час проєктування стійкого до збоїв коду: прийняття будь-якого з них за істину може призвести до помилкової логіки, нездатної врахувати реалії та складність розподілених систем.
+
+Див. також:
+
+- [Foraging for the Fallacies of Distributed Computing (Part 1) — Вайдегі Джоші, Medium](https://medium.com/baseds/foraging-for-the-fallacies-of-distributed-computing-part-1-1b35c3b85b53)
+
+<a id="the-principle-of-least-astonishment"></a>
+
+### Принцип найменшого здивування (Principle of Least Astonishment)
+
+[Принцип найменшого здивування у Вікіпедії](https://en.wikipedia.org/wiki/Principle_of_least_astonishment)
+
+> Люди є частиною системи. Проєктування має відповідати досвіду, очікуванням та ментальним моделям користувача.
+>
+> Франс Каашук
+
+Принцип пропонує проєктувати системи й інтерфейси так, щоб їхню функціональність було легко виявляти та щоб вона відповідала очікуванням користувачів. Варто уникати функціональності, яка «дивує» користувачів, на користь тієї, яку можна інтуїтивно зрозуміти на основі наявних патернів і практик.
+
+Багато прикладів є в користувацьких інтерфейсах, як-от жест протягування вниз у мобільному застосунку для оновлення вмісту. Інший приклад — інструменти командного рядка, для яких існує багато стандартів щодо найменування параметрів, поширених параметрів, що мають бути доступними, тощо.
+
+Див. також:
+
+- Домовленості замість конфігурації (Convention Over Configuration).
+
+<a id="reading-list"></a>
+
+## Список літератури
+
+Якщо ці концепції вас зацікавили, вам можуть сподобатися такі книжки.
+
+- [Clean Code — Роберт К. Мартін](https://www.goodreads.com/book/show/3735293-clean-code) — одна з найавторитетніших книжок про написання чистого коду, який легко підтримувати.
+- [Extreme Programming Installed — Рон Джеффріс, Енн Андерсон, Чет Гендріксон](https://www.goodreads.com/en/book/show/67834) — охоплює основні принципи екстремального програмування.
+- [Gödel, Escher, Bach: An Eternal Golden Braid — Дуглас Р. Гофштадтер](https://www.goodreads.com/book/show/24113.G_del_Escher_Bach) — книжка, яку складно класифікувати. [Закон Гофштадтера](#hofstadters-law) походить із неї.
+- [Structure and Interpretation of Computer Programs — Гарольд Абельсон, Джеральд Джей Сассман, Джулі Сассман](https://www.goodreads.com/book/show/43713) — якщо ви вивчали комп'ютерні науки або електротехніку в MIT чи Кембриджі, ця книжка була вашим вступом до програмування. Багато людей називають її переломним моментом у своєму житті.
+- [The Cathedral and the Bazaar — Ерік С. Реймонд](https://en.wikipedia.org/wiki/The_Cathedral_and_the_Bazaar) — збірка есе про відкрите програмне забезпечення, джерело [закону Лінуса](#linuss-law).
+- [The Dilbert Principle — Скотт Адамс](https://www.goodreads.com/book/show/85574.The_Dilbert_Principle) — гумористичний погляд на корпоративну Америку від автора [принципу Ділберта](#the-dilbert-principle).
+- [The Mythical Man Month — Фредерік П. Брукс-молодший](https://www.goodreads.com/book/show/13629.The_Mythical_Man_Month) — класична праця з програмної інженерії. [Закон Брукса](#brooks-law) — одна з її центральних тем.
+- [The Peter Principle — Лоуренс Дж. Пітер](https://www.goodreads.com/book/show/890728.The_Peter_Principle) — ще один гумористичний погляд на проблеми великих організацій та управління людьми, джерело [принципу Пітера](#the-peter-principle).
+
+<a id="online-resources"></a>
+
+## Онлайн-ресурси
+
+Корисні ресурси та матеріали для читання.
+
+- [CB Insights: 8 Laws Driving Success In Tech: Amazon's 2-Pizza Rule, The 80/20 Principle, & More](https://www.cbinsights.com/research/report/tech-laws-success-failure) — цікава стаття про деякі закони, які суттєво вплинули на технологічну галузь.
+
+<a id="podcast"></a>
+
+## Подкаст
+
+Про Hacker Laws розповідали в подкасті [The Changelog](https://changelog.com/podcast/403). Епізод доступний за посиланням нижче:
+
+<a href="https://changelog.com/podcast/403" target="_blank"><img src="../images/changelog-podcast.png" width="800px" alt="Ілюстрація подкасту The Changelog" /></a>
+
+<a id="contributors"></a>
+
+## Учасники проєкту
+
+Дякуємо всім цим чудовим людям ([значення емодзі](https://allcontributors.org/docs/en/emoji-key)):
+
+<!-- ALL-CONTRIBUTORS-LIST:START - Do not remove or modify this section -->
+<!-- prettier-ignore-start -->
+<!-- markdownlint-disable -->
+<table>
+  <tbody>
+      <tr>
+        <td align="center" valign="top" width="14.29%"><a href="https://github.com/1t1e1"><img src="https://avatars.githubusercontent.com/u/41331326?v=4?s=100" width="100px;" alt="Talha Baris"/><br /><sub><b>Talha Baris</b></sub></a><br /><a href="https://github.com/dwmkerr/hacker-laws/commits?author=1t1e1" title="Documentation">&#128214;</a></td>
+        <td align="center" valign="top" width="14.29%"><a href="https://github.com/a0m0rajab"><img src="https://avatars.githubusercontent.com/u/18273833?v=4?s=100" width="100px;" alt="Abdurrahman Rajab"/><br /><sub><b>Abdurrahman Rajab</b></sub></a><br /><a href="https://github.com/dwmkerr/hacker-laws/commits?author=a0m0rajab" title="Documentation">&#128214;</a></td>
+        <td align="center" valign="top" width="14.29%"><a href="https://github.com/aaasko"><img src="https://avatars.githubusercontent.com/u/19328911?v=4?s=100" width="100px;" alt="Alexander K"/><br /><sub><b>Alexander K</b></sub></a><br /><a href="https://github.com/dwmkerr/hacker-laws/commits?author=aaasko" title="Documentation">&#128214;</a></td>
+        <td align="center" valign="top" width="14.29%"><a href="https://github.com/acevif"><img src="https://avatars.githubusercontent.com/u/1760274?v=4?s=100" width="100px;" alt="acevif"/><br /><sub><b>acevif</b></sub></a><br /><a href="https://github.com/dwmkerr/hacker-laws/commits?author=acevif" title="Documentation">&#128214;</a><a href="https://github.com/dwmkerr/hacker-laws/commits?author=acevif" title="Translation">&#127757;</a></td>
+        <td align="center" valign="top" width="14.29%"><a href="https://github.com/adambricelis"><img src="https://avatars.githubusercontent.com/u/29823730?v=4?s=100" width="100px;" alt="Adam Lis"/><br /><sub><b>Adam Lis</b></sub></a><br /><a href="https://github.com/dwmkerr/hacker-laws/commits?author=adambricelis" title="Documentation">&#128214;</a></td>
+        <td align="center" valign="top" width="14.29%"><a href="https://github.com/adiabatic"><img src="https://avatars.githubusercontent.com/u/101246?v=4?s=100" width="100px;" alt="adiabatic"/><br /><sub><b>adiabatic</b></sub></a><br /><a href="https://github.com/dwmkerr/hacker-laws/commits?author=adiabatic" title="Documentation">&#128214;</a></td>
+        <td align="center" valign="top" width="14.29%"><a href="https://github.com/aetiusflavius"><img src="https://avatars.githubusercontent.com/u/45836724?v=4?s=100" width="100px;" alt="aetiusflavius"/><br /><sub><b>aetiusflavius</b></sub></a><br /><a href="https://github.com/dwmkerr/hacker-laws/commits?author=aetiusflavius" title="Documentation">&#128214;</a></td>
+      </tr>
+      <tr>
+        <td align="center" valign="top" width="14.29%"><a href="https://github.com/akashchandwani"><img src="https://avatars.githubusercontent.com/u/3483277?v=4?s=100" width="100px;" alt="Akash Chandwani"/><br /><sub><b>Akash Chandwani</b></sub></a><br /><a href="https://github.com/dwmkerr/hacker-laws/commits?author=akashchandwani" title="Documentation">&#128214;</a></td>
+        <td align="center" valign="top" width="14.29%"><a href="https://github.com/akbarali1"><img src="https://avatars.githubusercontent.com/u/39323182?v=4?s=100" width="100px;" alt="Akbarali"/><br /><sub><b>Akbarali</b></sub></a><br /><a href="https://github.com/dwmkerr/hacker-laws/commits?author=akbarali1" title="Documentation">&#128214;</a></td>
+        <td align="center" valign="top" width="14.29%"><a href="https://github.com/allingeek"><img src="https://avatars.githubusercontent.com/u/1166083?v=4?s=100" width="100px;" alt="Jeff Nickoloff"/><br /><sub><b>Jeff Nickoloff</b></sub></a><br /><a href="https://github.com/dwmkerr/hacker-laws/commits?author=allingeek" title="Documentation">&#128214;</a></td>
+        <td align="center" valign="top" width="14.29%"><a href="https://github.com/aloisdg"><img src="https://avatars.githubusercontent.com/u/3449303?v=4?s=100" width="100px;" alt="Aloïs de Gouvello"/><br /><sub><b>Aloïs de Gouvello</b></sub></a><br /><a href="https://github.com/dwmkerr/hacker-laws/commits?author=aloisdg" title="Documentation">&#128214;</a></td>
+        <td align="center" valign="top" width="14.29%"><a href="https://github.com/AmaiSaeta"><img src="https://avatars.githubusercontent.com/u/345349?v=4?s=100" width="100px;" alt="天井冴太"/><br /><sub><b>天井冴太</b></sub></a><br /><a href="https://github.com/dwmkerr/hacker-laws/commits?author=AmaiSaeta" title="Documentation">&#128214;</a></td>
+        <td align="center" valign="top" width="14.29%"><a href="https://github.com/arywidiantara"><img src="https://avatars.githubusercontent.com/u/6029233?v=4?s=100" width="100px;" alt="Ary Widiantara"/><br /><sub><b>Ary Widiantara</b></sub></a><br /><a href="https://github.com/dwmkerr/hacker-laws/commits?author=arywidiantara" title="Documentation">&#128214;</a><a href="https://github.com/dwmkerr/hacker-laws/commits?author=arywidiantara" title="Translation">&#127757;</a></td>
+        <td align="center" valign="top" width="14.29%"><a href="https://github.com/BoltzmannBrain"><img src="https://avatars.githubusercontent.com/u/8323700?v=4?s=100" width="100px;" alt="Alexander Lavin"/><br /><sub><b>Alexander Lavin</b></sub></a><br /><a href="https://github.com/dwmkerr/hacker-laws/commits?author=BoltzmannBrain" title="Documentation">&#128214;</a></td>
+      </tr>
+      <tr>
+        <td align="center" valign="top" width="14.29%"><a href="https://github.com/brunns"><img src="https://avatars.githubusercontent.com/u/227768?v=4?s=100" width="100px;" alt="Simon Brunning"/><br /><sub><b>Simon Brunning</b></sub></a><br /><a href="https://github.com/dwmkerr/hacker-laws/commits?author=brunns" title="Documentation">&#128214;</a></td>
+        <td align="center" valign="top" width="14.29%"><a href="https://github.com/caretak3r"><img src="https://avatars.githubusercontent.com/u/50377477?v=4?s=100" width="100px;" alt="Rohit Gudi"/><br /><sub><b>Rohit Gudi</b></sub></a><br /><a href="https://github.com/dwmkerr/hacker-laws/commits?author=caretak3r" title="Documentation">&#128214;</a></td>
+        <td align="center" valign="top" width="14.29%"><a href="https://github.com/csparpa"><img src="https://avatars.githubusercontent.com/u/5172190?v=4?s=100" width="100px;" alt="Claudio Sparpaglione"/><br /><sub><b>Claudio Sparpaglione</b></sub></a><br /><a href="https://github.com/dwmkerr/hacker-laws/commits?author=csparpa" title="Documentation">&#128214;</a><a href="https://github.com/dwmkerr/hacker-laws/commits?author=csparpa" title="Translation">&#127757;</a></td>
+        <td align="center" valign="top" width="14.29%"><a href="https://github.com/darekkay"><img src="https://avatars.githubusercontent.com/u/3101914?v=4?s=100" width="100px;" alt="Darek Kay"/><br /><sub><b>Darek Kay</b></sub></a><br /><a href="https://github.com/dwmkerr/hacker-laws/commits?author=darekkay" title="Documentation">&#128214;</a></td>
+        <td align="center" valign="top" width="14.29%"><a href="https://github.com/dathanb"><img src="https://avatars.githubusercontent.com/u/463730?v=4?s=100" width="100px;" alt="Dathan Bennett"/><br /><sub><b>Dathan Bennett</b></sub></a><br /><a href="https://github.com/dwmkerr/hacker-laws/commits?author=dathanb" title="Documentation">&#128214;</a></td>
+        <td align="center" valign="top" width="14.29%"><a href="https://github.com/dbrusilovsky"><img src="https://avatars.githubusercontent.com/u/6788767?v=4?s=100" width="100px;" alt="Dan"/><br /><sub><b>Dan</b></sub></a><br /><a href="https://github.com/dwmkerr/hacker-laws/commits?author=dbrusilovsky" title="Documentation">&#128214;</a></td>
+        <td align="center" valign="top" width="14.29%"><a href="https://github.com/DillonAd"><img src="https://avatars.githubusercontent.com/u/28228453?v=4?s=100" width="100px;" alt="Dillon Adams"/><br /><sub><b>Dillon Adams</b></sub></a><br /><a href="https://github.com/dwmkerr/hacker-laws/commits?author=DillonAd" title="Documentation">&#128214;</a></td>
+      </tr>
+      <tr>
+        <td align="center" valign="top" width="14.29%"><a href="https://github.com/domdomegg"><img src="https://avatars.githubusercontent.com/u/4953590?v=4?s=100" width="100px;" alt="adam jones"/><br /><sub><b>adam jones</b></sub></a><br /><a href="https://github.com/dwmkerr/hacker-laws/commits?author=domdomegg" title="Documentation">&#128214;</a></td>
+        <td align="center" valign="top" width="14.29%"><a href="https://github.com/douglasnaphas"><img src="https://avatars.githubusercontent.com/u/5433410?v=4?s=100" width="100px;" alt="Douglas Naphas"/><br /><sub><b>Douglas Naphas</b></sub></a><br /><a href="https://github.com/dwmkerr/hacker-laws/commits?author=douglasnaphas" title="Documentation">&#128214;</a></td>
+        <td align="center" valign="top" width="14.29%"><a href="https://github.com/duongductrong"><img src="https://avatars.githubusercontent.com/u/39333905?v=4?s=100" width="100px;" alt="Trong Duong"/><br /><sub><b>Trong Duong</b></sub></a><br /><a href="https://github.com/dwmkerr/hacker-laws/commits?author=duongductrong" title="Documentation">&#128214;</a><a href="https://github.com/dwmkerr/hacker-laws/commits?author=duongductrong" title="Translation">&#127757;</a></td>
+        <td align="center" valign="top" width="14.29%"><a href="https://github.com/emmanuelbernard"><img src="https://avatars.githubusercontent.com/u/300760?v=4?s=100" width="100px;" alt="Emmanuel Bernard"/><br /><sub><b>Emmanuel Bernard</b></sub></a><br /><a href="https://github.com/dwmkerr/hacker-laws/commits?author=emmanuelbernard" title="Documentation">&#128214;</a><a href="https://github.com/dwmkerr/hacker-laws/commits?author=emmanuelbernard" title="Translation">&#127757;</a></td>
+        <td align="center" valign="top" width="14.29%"><a href="https://github.com/enzoferraribf"><img src="https://avatars.githubusercontent.com/u/38085602?v=4?s=100" width="100px;" alt="Enzo Ferrari"/><br /><sub><b>Enzo Ferrari</b></sub></a><br /><a href="https://github.com/dwmkerr/hacker-laws/commits?author=enzoferraribf" title="Documentation">&#128214;</a><a href="https://github.com/dwmkerr/hacker-laws/commits?author=enzoferraribf" title="Translation">&#127757;</a></td>
+        <td align="center" valign="top" width="14.29%"><a href="https://github.com/eugenioamn"><img src="https://avatars.githubusercontent.com/u/80601628?v=4?s=100" width="100px;" alt="Eugênio Moreira"/><br /><sub><b>Eugênio Moreira</b></sub></a><br /><a href="https://github.com/dwmkerr/hacker-laws/commits?author=eugenioamn" title="Documentation">&#128214;</a><a href="https://github.com/dwmkerr/hacker-laws/commits?author=eugenioamn" title="Translation">&#127757;</a></td>
+        <td align="center" valign="top" width="14.29%"><a href="https://github.com/FaycalKhe"><img src="https://avatars.githubusercontent.com/u/19981345?v=4?s=100" width="100px;" alt="Faycel"/><br /><sub><b>Faycel</b></sub></a><br /><a href="https://github.com/dwmkerr/hacker-laws/commits?author=FaycalKhe" title="Documentation">&#128214;</a></td>
+      </tr>
+      <tr>
+        <td align="center" valign="top" width="14.29%"><a href="https://github.com/felipeMinetto"><img src="https://avatars.githubusercontent.com/u/9260026?v=4?s=100" width="100px;" alt="Felipe S. Minetto"/><br /><sub><b>Felipe S. Minetto</b></sub></a><br /><a href="https://github.com/dwmkerr/hacker-laws/commits?author=felipeMinetto" title="Documentation">&#128214;</a></td>
+        <td align="center" valign="top" width="14.29%"><a href="https://github.com/FellerAilton"><img src="https://avatars.githubusercontent.com/u/13577115?v=4?s=100" width="100px;" alt="Feller Ailton"/><br /><sub><b>Feller Ailton</b></sub></a><br /><a href="https://github.com/dwmkerr/hacker-laws/commits?author=FellerAilton" title="Documentation">&#128214;</a><a href="https://github.com/dwmkerr/hacker-laws/commits?author=FellerAilton" title="Translation">&#127757;</a></td>
+        <td align="center" valign="top" width="14.29%"><a href="https://github.com/franciscogaluppo"><img src="https://avatars.githubusercontent.com/u/14260334?v=4?s=100" width="100px;" alt="Francisco Galuppo Azevedo"/><br /><sub><b>Francisco Galuppo Azevedo</b></sub></a><br /><a href="https://github.com/dwmkerr/hacker-laws/commits?author=franciscogaluppo" title="Documentation">&#128214;</a></td>
+        <td align="center" valign="top" width="14.29%"><a href="https://github.com/freddiefujiwara"><img src="https://avatars.githubusercontent.com/u/16923?v=4?s=100" width="100px;" alt="Fumikazu Fujiwara | Freddie"/><br /><sub><b>Fumikazu Fujiwara | Freddie</b></sub></a><br /><a href="https://github.com/dwmkerr/hacker-laws/commits?author=freddiefujiwara" title="Documentation">&#128214;</a><a href="https://github.com/dwmkerr/hacker-laws/commits?author=freddiefujiwara" title="Translation">&#127757;</a></td>
+        <td align="center" valign="top" width="14.29%"><a href="https://github.com/germangamboa95"><img src="https://avatars.githubusercontent.com/u/28633849?v=4?s=100" width="100px;" alt="German Gamboa Gonzalez"/><br /><sub><b>German Gamboa Gonzalez</b></sub></a><br /><a href="https://github.com/dwmkerr/hacker-laws/commits?author=germangamboa95" title="Documentation">&#128214;</a></td>
+        <td align="center" valign="top" width="14.29%"><a href="https://github.com/GGuinea"><img src="https://avatars.githubusercontent.com/u/44040042?v=4?s=100" width="100px;" alt="Kamil Zielinski"/><br /><sub><b>Kamil Zielinski</b></sub></a><br /><a href="https://github.com/dwmkerr/hacker-laws/commits?author=GGuinea" title="Documentation">&#128214;</a><a href="https://github.com/dwmkerr/hacker-laws/commits?author=GGuinea" title="Translation">&#127757;</a></td>
+        <td align="center" valign="top" width="14.29%"><a href="https://github.com/Ghost---Shadow"><img src="https://avatars.githubusercontent.com/u/7743925?v=4?s=100" width="100px;" alt="Souradeep Nanda"/><br /><sub><b>Souradeep Nanda</b></sub></a><br /><a href="https://github.com/dwmkerr/hacker-laws/commits?author=Ghost---Shadow" title="Documentation">&#128214;</a></td>
+      </tr>
+      <tr>
+        <td align="center" valign="top" width="14.29%"><a href="https://github.com/gmw"><img src="https://avatars.githubusercontent.com/u/572305?v=4?s=100" width="100px;" alt="Magnus Wissler"/><br /><sub><b>Magnus Wissler</b></sub></a><br /><a href="https://github.com/dwmkerr/hacker-laws/commits?author=gmw" title="Documentation">&#128214;</a></td>
+        <td align="center" valign="top" width="14.29%"><a href="https://github.com/gponsu"><img src="https://avatars.githubusercontent.com/u/1218494?v=4?s=100" width="100px;" alt="Vicente Pons"/><br /><sub><b>Vicente Pons</b></sub></a><br /><a href="https://github.com/dwmkerr/hacker-laws/commits?author=gponsu" title="Documentation">&#128214;</a><a href="https://github.com/dwmkerr/hacker-laws/commits?author=gponsu" title="Translation">&#127757;</a></td>
+        <td align="center" valign="top" width="14.29%"><a href="https://github.com/guettli"><img src="https://avatars.githubusercontent.com/u/414336?v=4?s=100" width="100px;" alt="Thomas Güttler"/><br /><sub><b>Thomas Güttler</b></sub></a><br /><a href="https://github.com/dwmkerr/hacker-laws/commits?author=guettli" title="Documentation">&#128214;</a></td>
+        <td align="center" valign="top" width="14.29%"><a href="https://github.com/gurjeet"><img src="https://avatars.githubusercontent.com/u/159099?v=4?s=100" width="100px;" alt="Gurjeet Singh"/><br /><sub><b>Gurjeet Singh</b></sub></a><br /><a href="https://github.com/dwmkerr/hacker-laws/commits?author=gurjeet" title="Documentation">&#128214;</a></td>
+        <td align="center" valign="top" width="14.29%"><a href="https://github.com/gustavothecoder"><img src="https://avatars.githubusercontent.com/u/57065994?v=4?s=100" width="100px;" alt="Gustavo Ribeiro"/><br /><sub><b>Gustavo Ribeiro</b></sub></a><br /><a href="https://github.com/dwmkerr/hacker-laws/commits?author=gustavothecoder" title="Documentation">&#128214;</a></td>
+        <td align="center" valign="top" width="14.29%"><a href="https://github.com/hemmatt"><img src="https://avatars.githubusercontent.com/u/22114089?v=4?s=100" width="100px;" alt="Amir Hemmati"/><br /><sub><b>Amir Hemmati</b></sub></a><br /><a href="https://github.com/dwmkerr/hacker-laws/commits?author=hemmatt" title="Documentation">&#128214;</a><a href="https://github.com/dwmkerr/hacker-laws/commits?author=hemmatt" title="Translation">&#127757;</a></td>
+        <td align="center" valign="top" width="14.29%"><a href="https://github.com/hituzi-no-sippo"><img src="https://avatars.githubusercontent.com/u/43565959?v=4?s=100" width="100px;" alt="hituzi no sippo"/><br /><sub><b>hituzi no sippo</b></sub></a><br /><a href="https://github.com/dwmkerr/hacker-laws/commits?author=hituzi-no-sippo" title="Documentation">&#128214;</a><a href="https://github.com/dwmkerr/hacker-laws/commits?author=hituzi-no-sippo" title="Translation">&#127757;</a></td>
+      </tr>
+      <tr>
+        <td align="center" valign="top" width="14.29%"><a href="https://github.com/hkutluay"><img src="https://avatars.githubusercontent.com/u/1468775?v=4?s=100" width="100px;" alt="Hakan Kutluay"/><br /><sub><b>Hakan Kutluay</b></sub></a><br /><a href="https://github.com/dwmkerr/hacker-laws/commits?author=hkutluay" title="Documentation">&#128214;</a><a href="https://github.com/dwmkerr/hacker-laws/commits?author=hkutluay" title="Translation">&#127757;</a></td>
+        <td align="center" valign="top" width="14.29%"><a href="https://github.com/hliyan"><img src="https://avatars.githubusercontent.com/u/6211831?v=4?s=100" width="100px;" alt="Hasitha N. Liyanage"/><br /><sub><b>Hasitha N. Liyanage</b></sub></a><br /><a href="https://github.com/dwmkerr/hacker-laws/commits?author=hliyan" title="Documentation">&#128214;</a></td>
+        <td align="center" valign="top" width="14.29%"><a href="https://github.com/hong4rc"><img src="https://avatars.githubusercontent.com/u/19208123?v=4?s=100" width="100px;" alt="Anh Hong"/><br /><sub><b>Anh Hong</b></sub></a><br /><a href="https://github.com/dwmkerr/hacker-laws/commits?author=hong4rc" title="Documentation">&#128214;</a></td>
+        <td align="center" valign="top" width="14.29%"><a href="https://github.com/i3anaan"><img src="https://avatars.githubusercontent.com/u/2911348?v=4?s=100" width="100px;" alt="Derk Developer"/><br /><sub><b>Derk Developer</b></sub></a><br /><a href="https://github.com/dwmkerr/hacker-laws/commits?author=i3anaan" title="Documentation">&#128214;</a></td>
+        <td align="center" valign="top" width="14.29%"><a href="https://github.com/iegik"><img src="https://avatars.githubusercontent.com/u/175293?v=4?s=100" width="100px;" alt="Arturs Jansons"/><br /><sub><b>Arturs Jansons</b></sub></a><br /><a href="https://github.com/dwmkerr/hacker-laws/commits?author=iegik" title="Documentation">&#128214;</a><a href="https://github.com/dwmkerr/hacker-laws/commits?author=iegik" title="Translation">&#127757;</a></td>
+        <td align="center" valign="top" width="14.29%"><a href="https://github.com/ioggstream"><img src="https://avatars.githubusercontent.com/u/1140844?v=4?s=100" width="100px;" alt="Roberto Polli"/><br /><sub><b>Roberto Polli</b></sub></a><br /><a href="https://github.com/dwmkerr/hacker-laws/commits?author=ioggstream" title="Documentation">&#128214;</a></td>
+        <td align="center" valign="top" width="14.29%"><a href="https://github.com/itallmakesense"><img src="https://avatars.githubusercontent.com/u/24618801?v=4?s=100" width="100px;" alt="Evgeny K."/><br /><sub><b>Evgeny K.</b></sub></a><br /><a href="https://github.com/dwmkerr/hacker-laws/commits?author=itallmakesense" title="Documentation">&#128214;</a></td>
+      </tr>
+      <tr>
+        <td align="center" valign="top" width="14.29%"><a href="https://github.com/jbednar"><img src="https://avatars.githubusercontent.com/u/1695496?v=4?s=100" width="100px;" alt="James A. Bednar"/><br /><sub><b>James A. Bednar</b></sub></a><br /><a href="https://github.com/dwmkerr/hacker-laws/commits?author=jbednar" title="Documentation">&#128214;</a></td>
+        <td align="center" valign="top" width="14.29%"><a href="https://github.com/jlozovei"><img src="https://avatars.githubusercontent.com/u/23343834?v=4?s=100" width="100px;" alt="Julio Lozovei"/><br /><sub><b>Julio Lozovei</b></sub></a><br /><a href="https://github.com/dwmkerr/hacker-laws/commits?author=jlozovei" title="Documentation">&#128214;</a><a href="https://github.com/dwmkerr/hacker-laws/commits?author=jlozovei" title="Translation">&#127757;</a></td>
+        <td align="center" valign="top" width="14.29%"><a href="https://github.com/JohnbelMDev"><img src="https://avatars.githubusercontent.com/u/47404011?v=4?s=100" width="100px;" alt="Johnbel Mahautiere"/><br /><sub><b>Johnbel Mahautiere</b></sub></a><br /><a href="https://github.com/dwmkerr/hacker-laws/commits?author=JohnbelMDev" title="Documentation">&#128214;</a></td>
+        <td align="center" valign="top" width="14.29%"><a href="https://github.com/jonbackhaus"><img src="https://avatars.githubusercontent.com/u/10749098?v=4?s=100" width="100px;" alt="Jonathan Backhaus"/><br /><sub><b>Jonathan Backhaus</b></sub></a><br /><a href="https://github.com/dwmkerr/hacker-laws/commits?author=jonbackhaus" title="Documentation">&#128214;</a></td>
+        <td align="center" valign="top" width="14.29%"><a href="https://github.com/Joshua-rose"><img src="https://avatars.githubusercontent.com/u/49696165?v=4?s=100" width="100px;" alt="Joshua Rose"/><br /><sub><b>Joshua Rose</b></sub></a><br /><a href="https://github.com/dwmkerr/hacker-laws/commits?author=Joshua-rose" title="Documentation">&#128214;</a></td>
+        <td align="center" valign="top" width="14.29%"><a href="https://github.com/k0gen"><img src="https://avatars.githubusercontent.com/u/3606313?v=4?s=100" width="100px;" alt="Mariusz Kogen"/><br /><sub><b>Mariusz Kogen</b></sub></a><br /><a href="https://github.com/dwmkerr/hacker-laws/commits?author=k0gen" title="Documentation">&#128214;</a><a href="https://github.com/dwmkerr/hacker-laws/commits?author=k0gen" title="Translation">&#127757;</a></td>
+        <td align="center" valign="top" width="14.29%"><a href="https://github.com/kelvins"><img src="https://avatars.githubusercontent.com/u/1009397?v=4?s=100" width="100px;" alt="Kelvin S. do Prado"/><br /><sub><b>Kelvin S. do Prado</b></sub></a><br /><a href="https://github.com/dwmkerr/hacker-laws/commits?author=kelvins" title="Documentation">&#128214;</a></td>
+      </tr>
+      <tr>
+        <td align="center" valign="top" width="14.29%"><a href="https://github.com/kenzoarima"><img src="https://avatars.githubusercontent.com/u/11406216?v=4?s=100" width="100px;" alt="Kenzo"/><br /><sub><b>Kenzo</b></sub></a><br /><a href="https://github.com/dwmkerr/hacker-laws/commits?author=kenzoarima" title="Documentation">&#128214;</a></td>
+        <td align="center" valign="top" width="14.29%"><a href="https://github.com/KevinBockelandt"><img src="https://avatars.githubusercontent.com/u/1309797?v=4?s=100" width="100px;" alt="Kevin Bockelandt"/><br /><sub><b>Kevin Bockelandt</b></sub></a><br /><a href="https://github.com/dwmkerr/hacker-laws/commits?author=KevinBockelandt" title="Documentation">&#128214;</a><a href="https://github.com/dwmkerr/hacker-laws/commits?author=KevinBockelandt" title="Translation">&#127757;</a></td>
+        <td align="center" valign="top" width="14.29%"><a href="https://github.com/leocaraballo"><img src="https://avatars.githubusercontent.com/u/39670823?v=4?s=100" width="100px;" alt="leocaraballo"/><br /><sub><b>leocaraballo</b></sub></a><br /><a href="https://github.com/dwmkerr/hacker-laws/commits?author=leocaraballo" title="Documentation">&#128214;</a></td>
+        <td align="center" valign="top" width="14.29%"><a href="https://github.com/Leyka"><img src="https://avatars.githubusercontent.com/u/8690545?v=4?s=100" width="100px;" alt="Skander"/><br /><sub><b>Skander</b></sub></a><br /><a href="https://github.com/dwmkerr/hacker-laws/commits?author=Leyka" title="Documentation">&#128214;</a><a href="https://github.com/dwmkerr/hacker-laws/commits?author=Leyka" title="Translation">&#127757;</a></td>
+        <td align="center" valign="top" width="14.29%"><a href="https://github.com/lucanos"><img src="https://avatars.githubusercontent.com/u/126774?v=4?s=100" width="100px;" alt="Luke Stevenson"/><br /><sub><b>Luke Stevenson</b></sub></a><br /><a href="https://github.com/dwmkerr/hacker-laws/commits?author=lucanos" title="Documentation">&#128214;</a></td>
+        <td align="center" valign="top" width="14.29%"><a href="https://github.com/maekawatoshiki"><img src="https://avatars.githubusercontent.com/u/9913176?v=4?s=100" width="100px;" alt="Toshiki Maekawa"/><br /><sub><b>Toshiki Maekawa</b></sub></a><br /><a href="https://github.com/dwmkerr/hacker-laws/commits?author=maekawatoshiki" title="Documentation">&#128214;</a><a href="https://github.com/dwmkerr/hacker-laws/commits?author=maekawatoshiki" title="Translation">&#127757;</a></td>
+        <td align="center" valign="top" width="14.29%"><a href="https://github.com/manuel-rubio"><img src="https://avatars.githubusercontent.com/u/2188638?v=4?s=100" width="100px;" alt="Manuel Rubio"/><br /><sub><b>Manuel Rubio</b></sub></a><br /><a href="https://github.com/dwmkerr/hacker-laws/commits?author=manuel-rubio" title="Documentation">&#128214;</a><a href="https://github.com/dwmkerr/hacker-laws/commits?author=manuel-rubio" title="Translation">&#127757;</a></td>
+      </tr>
+      <tr>
+        <td align="center" valign="top" width="14.29%"><a href="https://github.com/marcosValle"><img src="https://avatars.githubusercontent.com/u/5929526?v=4?s=100" width="100px;" alt="Marcos Valle"/><br /><sub><b>Marcos Valle</b></sub></a><br /><a href="https://github.com/dwmkerr/hacker-laws/commits?author=marcosValle" title="Documentation">&#128214;</a></td>
+        <td align="center" valign="top" width="14.29%"><a href="https://github.com/markiv"><img src="https://avatars.githubusercontent.com/u/55100?v=4?s=100" width="100px;" alt="Vikram Kriplaney"/><br /><sub><b>Vikram Kriplaney</b></sub></a><br /><a href="https://github.com/dwmkerr/hacker-laws/commits?author=markiv" title="Documentation">&#128214;</a></td>
+        <td align="center" valign="top" width="14.29%"><a href="https://github.com/MEgooneh"><img src="https://avatars.githubusercontent.com/u/50715544?v=4?s=100" width="100px;" alt="MEGAGON"/><br /><sub><b>MEGAGON</b></sub></a><br /><a href="https://github.com/dwmkerr/hacker-laws/commits?author=MEgooneh" title="Documentation">&#128214;</a></td>
+        <td align="center" valign="top" width="14.29%"><a href="https://github.com/michalkaptur"><img src="https://avatars.githubusercontent.com/u/5767340?v=4?s=100" width="100px;" alt="Michal Kaptur"/><br /><sub><b>Michal Kaptur</b></sub></a><br /><a href="https://github.com/dwmkerr/hacker-laws/commits?author=michalkaptur" title="Documentation">&#128214;</a></td>
+        <td align="center" valign="top" width="14.29%"><a href="https://github.com/MrRyansan"><img src="https://avatars.githubusercontent.com/u/7519454?v=4?s=100" width="100px;" alt="Ryan Stubberfield"/><br /><sub><b>Ryan Stubberfield</b></sub></a><br /><a href="https://github.com/dwmkerr/hacker-laws/commits?author=MrRyansan" title="Documentation">&#128214;</a></td>
+        <td align="center" valign="top" width="14.29%"><a href="https://github.com/mt-gitlocalize"><img src="https://avatars.githubusercontent.com/u/34438160?v=4?s=100" width="100px;" alt="mt-gitlocalize"/><br /><sub><b>mt-gitlocalize</b></sub></a><br /><a href="https://github.com/dwmkerr/hacker-laws/commits?author=mt-gitlocalize" title="Documentation">&#128214;</a><a href="https://github.com/dwmkerr/hacker-laws/commits?author=mt-gitlocalize" title="Translation">&#127757;</a></td>
+        <td align="center" valign="top" width="14.29%"><a href="https://github.com/mzeis"><img src="https://avatars.githubusercontent.com/u/371060?v=4?s=100" width="100px;" alt="Matthias Zeis"/><br /><sub><b>Matthias Zeis</b></sub></a><br /><a href="https://github.com/dwmkerr/hacker-laws/commits?author=mzeis" title="Documentation">&#128214;</a></td>
+      </tr>
+      <tr>
+        <td align="center" valign="top" width="14.29%"><a href="https://github.com/NicanorB"><img src="https://avatars.githubusercontent.com/u/37939917?v=4?s=100" width="100px;" alt="Nicu Borta"/><br /><sub><b>Nicu Borta</b></sub></a><br /><a href="https://github.com/dwmkerr/hacker-laws/commits?author=NicanorB" title="Documentation">&#128214;</a></td>
+        <td align="center" valign="top" width="14.29%"><a href="https://github.com/nuno-barreiro"><img src="https://avatars.githubusercontent.com/u/114126?v=4?s=100" width="100px;" alt="Nuno Barreiro"/><br /><sub><b>Nuno Barreiro</b></sub></a><br /><a href="https://github.com/dwmkerr/hacker-laws/commits?author=nuno-barreiro" title="Documentation">&#128214;</a></td>
+        <td align="center" valign="top" width="14.29%"><a href="https://github.com/nusr"><img src="https://avatars.githubusercontent.com/u/12200340?v=4?s=100" width="100px;" alt="Steve Xu"/><br /><sub><b>Steve Xu</b></sub></a><br /><a href="https://github.com/dwmkerr/hacker-laws/commits?author=nusr" title="Documentation">&#128214;</a></td>
+        <td align="center" valign="top" width="14.29%"><a href="https://github.com/ohno418"><img src="https://avatars.githubusercontent.com/u/24674436?v=4?s=100" width="100px;" alt="Yutaro Ohno"/><br /><sub><b>Yutaro Ohno</b></sub></a><br /><a href="https://github.com/dwmkerr/hacker-laws/commits?author=ohno418" title="Documentation">&#128214;</a><a href="https://github.com/dwmkerr/hacker-laws/commits?author=ohno418" title="Translation">&#127757;</a></td>
+        <td align="center" valign="top" width="14.29%"><a href="https://github.com/pavelpy"><img src="https://avatars.githubusercontent.com/u/14904324?v=4?s=100" width="100px;" alt="Pavel"/><br /><sub><b>Pavel</b></sub></a><br /><a href="https://github.com/dwmkerr/hacker-laws/commits?author=pavelpy" title="Documentation">&#128214;</a></td>
+        <td align="center" valign="top" width="14.29%"><a href="https://github.com/puremana"><img src="https://avatars.githubusercontent.com/u/2869411?v=4?s=100" width="100px;" alt="Jeremy"/><br /><sub><b>Jeremy</b></sub></a><br /><a href="https://github.com/dwmkerr/hacker-laws/commits?author=puremana" title="Documentation">&#128214;</a></td>
+        <td align="center" valign="top" width="14.29%"><a href="https://github.com/pusewicz"><img src="https://avatars.githubusercontent.com/u/940?v=4?s=100" width="100px;" alt="Piotr Usewicz"/><br /><sub><b>Piotr Usewicz</b></sub></a><br /><a href="https://github.com/dwmkerr/hacker-laws/commits?author=pusewicz" title="Documentation">&#128214;</a></td>
+      </tr>
+      <tr>
+        <td align="center" valign="top" width="14.29%"><a href="https://github.com/rafedramzi"><img src="https://avatars.githubusercontent.com/u/68276604?v=4?s=100" width="100px;" alt="Rafed Ramzi"/><br /><sub><b>Rafed Ramzi</b></sub></a><br /><a href="https://github.com/dwmkerr/hacker-laws/commits?author=rafedramzi" title="Documentation">&#128214;</a></td>
+        <td align="center" valign="top" width="14.29%"><a href="https://github.com/rbalazs"><img src="https://avatars.githubusercontent.com/u/1642641?v=4?s=100" width="100px;" alt="Balázs Richer"/><br /><sub><b>Balázs Richer</b></sub></a><br /><a href="https://github.com/dwmkerr/hacker-laws/commits?author=rbalazs" title="Documentation">&#128214;</a></td>
+        <td align="center" valign="top" width="14.29%"><a href="https://github.com/rednafi"><img src="https://avatars.githubusercontent.com/u/30027932?v=4?s=100" width="100px;" alt="Redowan Delowar"/><br /><sub><b>Redowan Delowar</b></sub></a><br /><a href="https://github.com/dwmkerr/hacker-laws/commits?author=rednafi" title="Documentation">&#128214;</a></td>
+        <td align="center" valign="top" width="14.29%"><a href="https://github.com/RichMorin"><img src="https://avatars.githubusercontent.com/u/31372?v=4?s=100" width="100px;" alt="Rich Morin"/><br /><sub><b>Rich Morin</b></sub></a><br /><a href="https://github.com/dwmkerr/hacker-laws/commits?author=RichMorin" title="Documentation">&#128214;</a></td>
+        <td align="center" valign="top" width="14.29%"><a href="https://github.com/rjbarbour"><img src="https://avatars.githubusercontent.com/u/570636?v=4?s=100" width="100px;" alt="Robert Barbour"/><br /><sub><b>Robert Barbour</b></sub></a><br /><a href="https://github.com/dwmkerr/hacker-laws/commits?author=rjbarbour" title="Documentation">&#128214;</a></td>
+        <td align="center" valign="top" width="14.29%"><a href="https://github.com/rodrigocfd"><img src="https://avatars.githubusercontent.com/u/1283868?v=4?s=100" width="100px;" alt="Rodrigo"/><br /><sub><b>Rodrigo</b></sub></a><br /><a href="https://github.com/dwmkerr/hacker-laws/commits?author=rodrigocfd" title="Documentation">&#128214;</a></td>
+        <td align="center" valign="top" width="14.29%"><a href="https://github.com/rogermarlow"><img src="https://avatars.githubusercontent.com/u/412056?v=4?s=100" width="100px;" alt="Roger Marlow"/><br /><sub><b>Roger Marlow</b></sub></a><br /><a href="https://github.com/dwmkerr/hacker-laws/commits?author=rogermarlow" title="Documentation">&#128214;</a></td>
+      </tr>
+      <tr>
+        <td align="center" valign="top" width="14.29%"><a href="https://github.com/rrix"><img src="https://avatars.githubusercontent.com/u/138102?v=4?s=100" width="100px;" alt="Ryan Rix"/><br /><sub><b>Ryan Rix</b></sub></a><br /><a href="https://github.com/dwmkerr/hacker-laws/commits?author=rrix" title="Documentation">&#128214;</a></td>
+        <td align="center" valign="top" width="14.29%"><a href="https://github.com/smetsth"><img src="https://avatars.githubusercontent.com/u/1089629?v=4?s=100" width="100px;" alt="Thomas Smets"/><br /><sub><b>Thomas Smets</b></sub></a><br /><a href="https://github.com/dwmkerr/hacker-laws/commits?author=smetsth" title="Documentation">&#128214;</a></td>
+        <td align="center" valign="top" width="14.29%"><a href="https://github.com/solarrust"><img src="https://avatars.githubusercontent.com/u/13676514?v=4?s=100" width="100px;" alt="Alena Batitskaia"/><br /><sub><b>Alena Batitskaia</b></sub></a><br /><a href="https://github.com/dwmkerr/hacker-laws/commits?author=solarrust" title="Documentation">&#128214;</a></td>
+        <td align="center" valign="top" width="14.29%"><a href="https://github.com/sowings13"><img src="https://avatars.githubusercontent.com/u/4048349?v=4?s=100" width="100px;" alt="Steve"/><br /><sub><b>Steve</b></sub></a><br /><a href="https://github.com/dwmkerr/hacker-laws/commits?author=sowings13" title="Documentation">&#128214;</a></td>
+        <td align="center" valign="top" width="14.29%"><a href="https://github.com/Tadas"><img src="https://avatars.githubusercontent.com/u/11361062?v=4?s=100" width="100px;" alt="Tadas Medišauskas"/><br /><sub><b>Tadas Medišauskas</b></sub></a><br /><a href="https://github.com/dwmkerr/hacker-laws/commits?author=Tadas" title="Documentation">&#128214;</a></td>
+        <td align="center" valign="top" width="14.29%"><a href="https://github.com/tfnico"><img src="https://avatars.githubusercontent.com/u/252063?v=4?s=100" width="100px;" alt="tfnico"/><br /><sub><b>tfnico</b></sub></a><br /><a href="https://github.com/dwmkerr/hacker-laws/commits?author=tfnico" title="Documentation">&#128214;</a></td>
+        <td align="center" valign="top" width="14.29%"><a href="https://github.com/thomasmerz"><img src="https://avatars.githubusercontent.com/u/18568381?v=4?s=100" width="100px;" alt="Thomas Merz"/><br /><sub><b>Thomas Merz</b></sub></a><br /><a href="https://github.com/dwmkerr/hacker-laws/commits?author=thomasmerz" title="Documentation">&#128214;</a></td>
+      </tr>
+      <tr>
+        <td align="center" valign="top" width="14.29%"><a href="https://github.com/tobiasbueschel"><img src="https://avatars.githubusercontent.com/u/13087421?v=4?s=100" width="100px;" alt="Tobias Büschel"/><br /><sub><b>Tobias Büschel</b></sub></a><br /><a href="https://github.com/dwmkerr/hacker-laws/commits?author=tobiasbueschel" title="Documentation">&#128214;</a></td>
+        <td align="center" valign="top" width="14.29%"><a href="https://github.com/truonghoangnguyen"><img src="https://avatars.githubusercontent.com/u/1657877?v=4?s=100" width="100px;" alt="nguyên"/><br /><sub><b>nguyên</b></sub></a><br /><a href="https://github.com/dwmkerr/hacker-laws/commits?author=truonghoangnguyen" title="Documentation">&#128214;</a><a href="https://github.com/dwmkerr/hacker-laws/commits?author=truonghoangnguyen" title="Translation">&#127757;</a></td>
+        <td align="center" valign="top" width="14.29%"><a href="https://github.com/uberbrady"><img src="https://avatars.githubusercontent.com/u/36335?v=4?s=100" width="100px;" alt="Brady Wetherington"/><br /><sub><b>Brady Wetherington</b></sub></a><br /><a href="https://github.com/dwmkerr/hacker-laws/commits?author=uberbrady" title="Documentation">&#128214;</a></td>
+        <td align="center" valign="top" width="14.29%"><a href="https://github.com/umutphp"><img src="https://avatars.githubusercontent.com/u/3245166?v=4?s=100" width="100px;" alt="Umut Işık"/><br /><sub><b>Umut Işık</b></sub></a><br /><a href="https://github.com/dwmkerr/hacker-laws/commits?author=umutphp" title="Documentation">&#128214;</a><a href="https://github.com/dwmkerr/hacker-laws/commits?author=umutphp" title="Translation">&#127757;</a></td>
+        <td align="center" valign="top" width="14.29%"><a href="https://github.com/underq"><img src="https://avatars.githubusercontent.com/u/1336062?v=4?s=100" width="100px;" alt="Delangue Benjamin"/><br /><sub><b>Delangue Benjamin</b></sub></a><br /><a href="https://github.com/dwmkerr/hacker-laws/commits?author=underq" title="Documentation">&#128214;</a><a href="https://github.com/dwmkerr/hacker-laws/commits?author=underq" title="Translation">&#127757;</a></td>
+        <td align="center" valign="top" width="14.29%"><a href="https://github.com/VacariGabriel"><img src="https://avatars.githubusercontent.com/u/45668148?v=4?s=100" width="100px;" alt="Gabriel Vacari"/><br /><sub><b>Gabriel Vacari</b></sub></a><br /><a href="https://github.com/dwmkerr/hacker-laws/commits?author=VacariGabriel" title="Documentation">&#128214;</a><a href="https://github.com/dwmkerr/hacker-laws/commits?author=VacariGabriel" title="Translation">&#127757;</a></td>
+        <td align="center" valign="top" width="14.29%"><a href="https://github.com/wppoland"><img src="https://avatars.githubusercontent.com/u/19728801?v=4?s=100" width="100px;" alt="Mariusz Szatkowski"/><br /><sub><b>Mariusz Szatkowski</b></sub></a><br /><a href="https://github.com/dwmkerr/hacker-laws/commits?author=wppoland" title="Documentation">&#128214;</a><a href="https://github.com/dwmkerr/hacker-laws/commits?author=wppoland" title="Translation">&#127757;</a></td>
+      </tr>
+      <tr>
+        <td align="center" valign="top" width="14.29%"><a href="https://github.com/wzel"><img src="https://avatars.githubusercontent.com/u/26030172?v=4?s=100" width="100px;" alt="wzel"/><br /><sub><b>wzel</b></sub></a><br /><a href="https://github.com/dwmkerr/hacker-laws/commits?author=wzel" title="Documentation">&#128214;</a></td>
+        <td align="center" valign="top" width="14.29%"><a href="https://github.com/yanamura"><img src="https://avatars.githubusercontent.com/u/875297?v=4?s=100" width="100px;" alt="Yasuharu Yanamura"/><br /><sub><b>Yasuharu Yanamura</b></sub></a><br /><a href="https://github.com/dwmkerr/hacker-laws/commits?author=yanamura" title="Documentation">&#128214;</a></td>
+      </tr>
+  </tbody>
+</table>
+
+<!-- markdownlint-restore -->
+<!-- prettier-ignore-end -->
+
+<!-- ALL-CONTRIBUTORS-LIST:END -->
+
+Окрема подяка Девіду Гіґґінсу та Пепе Бавагану, які зробили внесок до закриття своїх акаунтів GitHub, тому їх неможливо зазначити в списку вище.
+
+Цей проєкт дотримується специфікації [all-contributors](https://github.com/all-contributors/all-contributors). Вітаються внески будь-якого виду!
