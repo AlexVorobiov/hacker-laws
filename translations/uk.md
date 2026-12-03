@@ -4,7 +4,16 @@
 
 [Оригінальний проєкт](https://github.com/dwmkerr/hacker-laws) · [hackerlaws.dev](https://hackerlaws.dev)
 
-> Робочий фрагмент перекладу. Джерело: David Kerr (dwmkerr) та учасники проєкту hacker-laws, README.md, blob `4c484246d91a4cd5585037018d7b9f8817d30972`. Оригінал і переклад поширюються за ліцензією [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Зміни: переклад українською мовою. Фрагмент охоплює вступ і перші 16 законів; решту матеріалу ще не перекладено. Шляхи до ілюстрацій розраховані на розміщення файлу в каталозі `translations/` оригінального репозиторію.
+> Український переклад [оригінального README](https://github.com/dwmkerr/hacker-laws/blob/main/README.md) Девіда Керра (dwmkerr) та учасників проєкту hacker-laws. Версія джерела: Git blob `4c484246d91a4cd5585037018d7b9f8817d30972`. Оригінал і переклад поширюються за ліцензією [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Зміни: переклад українською мовою, локалізація навігації, примітка перекладача щодо розбіжності в законі Кумі та відображення нерозроблених посилань TODO як звичайного тексту.
+
+<p align="center"><a href="https://github.com/sponsors/dwmkerr/sponsorships?frequency=one-time&amount=5"><img src="https://img.shields.io/badge/thanks-donate-ea4aaa?logo=githubsponsors&logoColor=white" alt="Підтримати автора" /></a> <a href="https://humanbookproject.com/try/hacker-laws?utm_source=hacker-laws-github&utm_medium=badge"><img src="https://img.shields.io/badge/Human_Book-read_%C2%B7_listen_%C2%B7_ask-9d562a" alt="Читати на Human Book" /></a></p>
+
+- Нова книжка автора [Effective Shell (онлайн-версія)](https://effective-shell.com), також доступна на [Amazon (друкована версія та Kindle)](https://amzn.to/4ho0F91).
+- Спробуйте [hackerlaws.dev](https://hackerlaws.dev).
+- Читайте, слухайте та ставте запитання про Hacker Laws на [Human Book](https://humanbookproject.com/try/hacker-laws?utm_source=hacker-laws-github&utm_medium=badge).
+- Ознайомтеся з новим проєктом автора [Terminal AI](https://github.com/dwmkerr/terminal-ai).
+- Послухайте подкаст [The Changelog — Laws for Hackers to Live By](https://changelog.com/podcast/403).
+- [English](../README.md) · Інші переклади: [🇧🇷](./pt-BR.md) [🇨🇳](https://github.com/nusr/hacker-laws-zh) [🇫🇷](./fr.md) [🇮🇹](./it-IT.md) [🇱🇻](./lv.md) [🇰🇷](https://github.com/codeanddonuts/hacker-laws-kr) [🇷🇺](https://github.com/solarrust/hacker-laws) [🇪🇸](./es-ES.md) [🇹🇷](./tr.md) [🇮🇩](./id.md) [🇯🇵](./jp.md) [🇵🇱](./pl.md) [🇻🇳](./vi.md) · 🇺🇦 Українська
 
 ## Зміст
 
@@ -12,20 +21,78 @@
 - [Закони](#laws)
   - [Принцип 90–9–1 (правило 1%)](#9091-principle-1-rule)
   - [Правило 90–90](#9090-rule)
-  - [Закон Амдала](#amdahls-law)
-  - [Теорія розбитих вікон](#the-broken-windows-theory)
-  - [Закон Брукса](#brooks-law)
+  - [Закон Амдала (Amdahl’s Law)](#amdahls-law)
+  - [Теорія розбитих вікон (Broken Windows Theory)](#the-broken-windows-theory)
+  - [Закон Брукса (Brooks’ Law)](#brooks-law)
   - [Теорема CAP (теорема Брюера)](#cap-theorem-brewers-theorem)
   - [Три закони Кларка](#clarkes-three-laws)
-  - [Закон Конвея](#conways-law)
-  - [Закон Каннінгема](#cunninghams-law)
-  - [Число Данбара](#dunbars-number)
-  - [Ефект Даннінга — Крюґера](#the-dunning-kruger-effect)
-  - [Закон Фіттса](#fitts-law)
-  - [Закон Галла](#galls-law)
-  - [Закон Ґудгарта](#goodharts-law)
-  - [Бритва Генлона](#hanlons-razor)
-  - [Закон Гіка (закон Гіка — Гаймана)](#hicks-law-hick-hyman-law)
+  - [Закон Конвея (Conway’s Law)](#conways-law)
+  - [Закон Каннінгема (Cunningham’s Law)](#cunninghams-law)
+  - [Число Данбара (Dunbar’s Number)](#dunbars-number)
+  - [Ефект Даннінга — Крюґера (Dunning–Kruger Effect)](#the-dunning-kruger-effect)
+  - [Закон Фіттса (Fitts’ Law)](#fitts-law)
+  - [Закон Галла (Gall’s Law)](#galls-law)
+  - [Закон Ґудгарта (Goodhart’s Law)](#goodharts-law)
+  - [Бритва Генлона (Hanlon’s Razor)](#hanlons-razor)
+  - [Закон Гіка (закон Гіка — Гаймана, Hick–Hyman Law)](#hicks-law-hick-hyman-law)
+  - [Закон Гофштадтера (Hofstadter's Law)](#hofstadters-law)
+  - [Закон Гатбера (Hutber's Law)](#hutbers-law)
+  - [Цикл ажіотажу та закон Амари (Hype Cycle & Amara's Law)](#the-hype-cycle--amaras-law)
+  - [Закон Гайрума (закон неявних інтерфейсів, Hyrum's Law)](#hyrums-law-the-law-of-implicit-interfaces)
+  - [Парадокс Джевонса (Jevons' Paradox)](#jevons-paradox)
+  - [Вхід — обробка — вихід (Input–Process–Output, IPO)](#input-process-output-ipo)
+  - [Закон Кернігана (Kernighan's Law)](#kernighans-law)
+  - [Закон Кумі (Koomey's Law)](#koomeys-law)
+  - [Закон Лінуса (Linus's Law)](#linuss-law)
+  - [Закон Меткалфа (Metcalfe's Law)](#metcalfes-law)
+  - [Закон Мура (Moore's Law)](#moores-law)
+  - [Закон Мерфі / закон підлості (Murphy's Law / Sod's Law)](#murphys-law--sods-law)
+  - [Бритва Оккама (Occam's Razor)](#occams-razor)
+  - [Закон Паркінсона (Parkinson's Law)](#parkinsons-law)
+  - [Ефект передчасної оптимізації (Premature Optimization Effect)](#premature-optimization-effect)
+  - [Закон Патта (Putt's Law)](#putts-law)
+  - [Закон Ріда (Reed's Law)](#reeds-law)
+  - [Гіркий урок (The Bitter Lesson)](#the-bitter-lesson)
+  - [Ефект Рінгельмана (Ringelmann Effect)](#the-ringelmann-effect)
+  - [Закон збереження складності (закон Теслера, Tesler's Law)](#the-law-of-conservation-of-complexity-teslers-law)
+  - [Закон Деметри (Law of Demeter)](#the-law-of-demeter)
+  - [Закон негерметичних абстракцій (Law of Leaky Abstractions)](#the-law-of-leaky-abstractions)
+  - [Закон інструмента (Law of the Instrument)](#the-law-of-the-instrument)
+  - [Закон тривіальності (Law of Triviality)](#the-law-of-triviality)
+  - [Філософія Unix (Unix Philosophy)](#the-unix-philosophy)
+  - [Правило скаута (Scout Rule)](#the-scout-rule)
+  - [Ефект другої системи (Second-System Effect)](#the-second-system-effect)
+  - [Модель Spotify (Spotify Model)](#the-spotify-model)
+  - [Правило двох піц (Two Pizza Rule)](#the-two-pizza-rule)
+  - [Закон Тваймана (Twyman's Law)](#twymans-law)
+  - [Закон Вадлера (Wadler's Law)](#wadlers-law)
+  - [Закон Вітона (Wheaton's Law)](#wheatons-law)
+- [Принципи](#principles)
+  - [Усі моделі хибні (закон Джорджа Бокса, All Models Are Wrong)](#all-models-are-wrong-george-boxs-law)
+  - [Паркан Честертона (Chesterton's Fence)](#chestertons-fence)
+  - [Принцип Керкгоффса (Kerckhoffs's Principle)](#kerckhoffss-principle)
+  - [Ефект Мертвого моря (Dead Sea Effect)](#the-dead-sea-effect)
+  - [Принцип Ділберта (Dilbert Principle)](#the-dilbert-principle)
+  - [Принцип Парето (правило 80/20, Pareto Principle)](#the-pareto-principle-the-8020-rule)
+  - [Принцип Ширкі (Shirky Principle)](#the-shirky-principle)
+  - [Стохастичний папуга (Stochastic Parrot)](#the-stochastic-parrot)
+  - [Принцип Пітера (Peter Principle)](#the-peter-principle)
+  - [Принцип робастності (закон Постела, Robustness Principle)](#the-robustness-principle-postels-law)
+  - [SOLID](#solid)
+  - [Принцип єдиної відповідальності (Single Responsibility Principle, SRP)](#the-single-responsibility-principle)
+  - [Принцип відкритості/закритості (Open/Closed Principle, OCP)](#the-openclosed-principle)
+  - [Принцип підстановки Лісков (Liskov Substitution Principle, LSP)](#the-liskov-substitution-principle)
+  - [Принцип розділення інтерфейсів (Interface Segregation Principle, ISP)](#the-interface-segregation-principle)
+  - [Принцип інверсії залежностей (Dependency Inversion Principle, DIP)](#the-dependency-inversion-principle)
+  - [Принцип DRY (Don't Repeat Yourself)](#the-dry-principle)
+  - [Принцип KISS (Keep It Simple, Stupid)](#the-kiss-principle)
+  - [YAGNI (You Aren't Gonna Need It)](#yagni)
+  - [Хибні припущення розподілених обчислень (Fallacies of Distributed Computing)](#the-fallacies-of-distributed-computing)
+  - [Принцип найменшого здивування (Principle of Least Astonishment)](#the-principle-of-least-astonishment)
+- [Список літератури](#reading-list)
+- [Онлайн-ресурси](#online-resources)
+- [Подкаст](#podcast)
+- [Учасники проєкту](#contributors)
 
 <a id="introduction"></a>
 
@@ -57,7 +124,7 @@
 
 Див. також:
 
-- [Принцип Парето](https://github.com/dwmkerr/hacker-laws#the-pareto-principle-the-8020-rule)
+- [Принцип Парето](#the-pareto-principle-the-8020-rule)
 
 <a id="9090-rule"></a>
 
@@ -67,12 +134,12 @@
 
 > На написання перших 90% коду припадають перші 90% часу розробки. На решту 10% коду припадають інші 90% часу розробки.
 
-Це іронічне переосмислення [принципу Парето (правила 80/20)](https://github.com/dwmkerr/hacker-laws#the-pareto-principle-the-8020-rule), яке підкреслює реальні труднощі завершення інженерної роботи. Подібна думка відображена і в [законі Гофштадтера](https://github.com/dwmkerr/hacker-laws#hofstadters-law).
+Це іронічне переосмислення [принципу Парето (правила 80/20)](#the-pareto-principle-the-8020-rule), яке підкреслює реальні труднощі завершення інженерної роботи. Подібна думка відображена і в [законі Гофштадтера](#hofstadters-law).
 
 Див. також:
 
-- [Закон Гофштадтера](https://github.com/dwmkerr/hacker-laws#hofstadters-law)
-- [Принцип Парето](https://github.com/dwmkerr/hacker-laws#the-pareto-principle-the-8020-rule)
+- [Закон Гофштадтера](#hofstadters-law)
+- [Принцип Парето](#the-pareto-principle-the-8020-rule)
 
 <a id="amdahls-law"></a>
 
@@ -90,12 +157,12 @@
 
 Як видно, навіть програма, яку можна розпаралелити на 50%, майже не виграє від використання понад 10 обчислювальних блоків. Водночас програма, яку можна розпаралелити на 95%, усе ще може суттєво прискорюватися навіть за використання понад тисячі обчислювальних блоків.
 
-У міру уповільнення дії [закону Мура](https://github.com/dwmkerr/hacker-laws#moores-law) та зростання швидкодії окремих процесорів розпаралелювання стає ключовим засобом підвищення продуктивності. Чудовий приклад — програмування графіки: сучасні обчислення на основі шейдерів дають змогу паралельно обробляти окремі пікселі або фрагменти. Саме тому сучасні відеокарти часто мають тисячі обчислювальних ядер (графічних або шейдерних блоків).
+У міру уповільнення дії [закону Мура](#moores-law) та зростання швидкодії окремих процесорів розпаралелювання стає ключовим засобом підвищення продуктивності. Чудовий приклад — програмування графіки: сучасні обчислення на основі шейдерів дають змогу паралельно обробляти окремі пікселі або фрагменти. Саме тому сучасні відеокарти часто мають тисячі обчислювальних ядер (графічних або шейдерних блоків).
 
 Див. також:
 
 - [Закон Брукса](#brooks-law)
-- [Закон Мура](https://github.com/dwmkerr/hacker-laws#moores-law)
+- [Закон Мура](#moores-law)
 
 <a id="the-broken-windows-theory"></a>
 
@@ -105,11 +172,11 @@
 
 Теорія розбитих вікон припускає, що видимі ознаки злочинності (або занедбаності середовища) призводять до нових і серйозніших злочинів (або подальшого погіршення стану середовища).
 
-Цю теорію застосовують і до розробки програмного забезпечення. Відповідно до неї, низькоякісний код (або [технічний борг](https://github.com/dwmkerr/hacker-laws#TODO)) може створити враження, що зусилля з підвищення якості ігноруватимуть або недооцінюватимуть. Це, своєю чергою, сприяє появі нового низькоякісного коду. Ефект накопичується, і з часом якість суттєво погіршується.
+Цю теорію застосовують і до розробки програмного забезпечення. Відповідно до неї, низькоякісний код (або технічний борг) може створити враження, що зусилля з підвищення якості ігноруватимуть або недооцінюватимуть. Це, своєю чергою, сприяє появі нового низькоякісного коду. Ефект накопичується, і з часом якість суттєво погіршується.
 
 Див. також:
 
-- [Технічний борг](https://github.com/dwmkerr/hacker-laws#TODO)
+- Технічний борг
 
 Приклади:
 
@@ -129,12 +196,12 @@
 
 Поширений у сфері управління проєктами вислів «Дев’ять жінок не можуть народити дитину за один місяць» стосується закону Брукса, зокрема того, що деякі види роботи неможливо розділити або виконувати паралельно.
 
-Це одна з центральних тем книги [«Міфічний людино-місяць» (The Mythical Man-Month)](https://github.com/dwmkerr/hacker-laws#reading-list).
+Це одна з центральних тем книги [«Міфічний людино-місяць» (The Mythical Man-Month)](#reading-list).
 
 Див. також:
 
-- [Марш смерті (Death March)](https://github.com/dwmkerr/hacker-laws#todo)
-- [Рекомендована література: The Mythical Man-Month](https://github.com/dwmkerr/hacker-laws#reading-list)
+- Марш смерті (Death March)
+- [Рекомендована література: The Mythical Man-Month](#reading-list)
 
 <a id="cap-theorem-brewers-theorem"></a>
 
@@ -146,9 +213,9 @@
 - **Доступність (Availability):** під час читання даних кожен запит отримує відповідь без помилки, але без гарантії того, що дані є найактуальнішими.
 - **Стійкість до розділення мережі (Partition Tolerance):** якщо довільна кількість мережевих запитів між вузлами завершується невдачею, система продовжує працювати відповідно до очікувань.
 
-Суть міркування така. Неможливо гарантувати, що розділення мережі ніколи не відбудеться (див. [хибні припущення розподілених обчислень](https://github.com/dwmkerr/hacker-laws#the-fallacies-of-distributed-computing)). Тому в разі розділення мережі можна або скасувати операцію (на користь узгодженості, але на шкоду доступності), або продовжити її (на користь доступності, але на шкоду узгодженості).
+Суть міркування така. Неможливо гарантувати, що розділення мережі ніколи не відбудеться (див. [хибні припущення розподілених обчислень](#the-fallacies-of-distributed-computing)). Тому в разі розділення мережі можна або скасувати операцію (на користь узгодженості, але на шкоду доступності), або продовжити її (на користь доступності, але на шкоду узгодженості).
 
-Назва походить від перших літер англійських назв гарантій (Consistency, Availability, Partition Tolerance). Важливо розуміти, що ця теорема не стосується [ACID](https://github.com/dwmkerr/hacker-laws#TODO), де узгодженість має інше визначення. Пізніше було сформульовано теорему [PACELC](https://github.com/dwmkerr/hacker-laws#TODO), яка додає обмеження, пов’язані із затримкою та узгодженістю за відсутності розділення мережі (тобто за нормальної роботи системи).
+Назва походить від перших літер англійських назв гарантій (Consistency, Availability, Partition Tolerance). Важливо розуміти, що ця теорема не стосується ACID, де узгодженість має інше визначення. Пізніше було сформульовано теорему PACELC, яка додає обмеження, пов’язані із затримкою та узгодженістю за відсутності розділення мережі (тобто за нормальної роботи системи).
 
 Більшість сучасних платформ баз даних неявно враховують цю теорему, надаючи користувачеві можливість обирати між операцією з високою доступністю (яка може допускати «брудне читання») та операцією з високою узгодженістю (наприклад, записом, підтвердженим кворумом).
 
@@ -158,9 +225,9 @@
 
 Див. також:
 
-- [ACID](https://github.com/dwmkerr/hacker-laws#TODO)
-- [Хибні припущення розподілених обчислень](https://github.com/dwmkerr/hacker-laws#the-fallacies-of-distributed-computing)
-- [PACELC](https://github.com/dwmkerr/hacker-laws#TODO)
+- ACID
+- [Хибні припущення розподілених обчислень](#the-fallacies-of-distributed-computing)
+- PACELC
 
 <a id="clarkes-three-laws"></a>
 
@@ -186,7 +253,7 @@
 
 Див. також:
 
-- [Модель Spotify](https://github.com/dwmkerr/hacker-laws#the-spotify-model)
+- [Модель Spotify](#the-spotify-model)
 
 <a id="cunninghams-law"></a>
 
@@ -268,7 +335,7 @@
 
 Див. також:
 
-- [KISS (Keep It Simple, Stupid)](https://github.com/dwmkerr/hacker-laws#the-kiss-principle)
+- [KISS (Keep It Simple, Stupid)](#the-kiss-principle)
 
 <a id="goodharts-law"></a>
 
@@ -545,16 +612,16 @@
 
 Пов'язаний з іменем [Едварда А. Мерфі-молодшого](https://en.wikipedia.org/wiki/Edward_A._Murphy_Jr.) закон Мерфі стверджує: якщо щось може піти не так, це станеться.
 
-Це поширений вислів серед розробників. Іноді несподіване трапляється під час розробки, тестування або навіть у продуктивному середовищі. Тут можна згадати й поширеніший у британській англійській мові закон підлості:
+Це поширений вислів серед розробників. Іноді несподіване трапляється під час розробки, тестування або навіть у виробничому середовищі. Тут можна згадати й поширеніший у британській англійській мові закон підлості:
 
 > Якщо щось може піти не так, це станеться в найгірший можливий момент.
 
-Ці «закони» зазвичай використовують жартома. Однак такі явища, як [упередження підтвердження](#TODO) та [упередження відбору](#TODO), можуть змушувати людей перебільшувати їхню значущість: коли все працює, більшість таких випадків залишається непоміченою, натомість збої помітніші й викликають більше обговорень.
+Ці «закони» зазвичай використовують жартома. Однак такі явища, як упередження підтвердження та упередження відбору, можуть змушувати людей перебільшувати їхню значущість: коли все працює, більшість таких випадків залишається непоміченою, натомість збої помітніші й викликають більше обговорень.
 
 Див. також:
 
-- [Упередження підтвердження](#TODO)
-- [Упередження відбору](#TODO)
+- Упередження підтвердження
+- Упередження відбору
 
 <a id="occams-razor"></a>
 
@@ -845,7 +912,7 @@ https://www.amazon.sg/Clean-Code-Handbook-Software-Craftsmanship/dp/0132350882
 
 Див. також:
 
-- [Стандарт Сагана](#TODO)
+- Стандарт Сагана
 
 <a id="wadlers-law"></a>
 
@@ -928,13 +995,13 @@ https://www.amazon.sg/Clean-Code-Handbook-Software-Craftsmanship/dp/0132350882
 >
 > _Формулювання принципу Керкгоффса Стівеном М. Белловіном_
 
-Цей принцип криптографії сформулював як аксіому криптограф Огюст Керкгоффс. Він стверджував, що криптосистема має залишатися захищеною, навіть якщо всі відомості про неї, крім ключа, є загальнодоступними. Не слід плутати з [безпекою через приховування](#todo) (security through obscurity).
+Цей принцип криптографії сформулював як аксіому криптограф Огюст Керкгоффс. Він стверджував, що криптосистема має залишатися захищеною, навіть якщо всі відомості про неї, крім ключа, є загальнодоступними. Не слід плутати з безпекою через приховування (security through obscurity).
 
 Золотий стандарт для будь-якої системи збереження таємниць полягає в тому, що подробиці реалізації мають бути доступними публічно без шкоди для безпеки системи.
 
 Історія криптографії показала, що відкрите обговорення й аналіз криптографічних систем сприяють створенню кращих і захищеніших систем, оскільки дослідники можуть перевіряти їх і виявляти потенційні вразливості.
 
-- [Максима Шеннона](#todo)
+- Максима Шеннона
 
 <a id="the-dead-sea-effect"></a>
 
